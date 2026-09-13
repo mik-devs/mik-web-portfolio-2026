@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="css/s.css">
+    <title>Mikko Carpe Momo | Portfolio</title>
+    <link rel="icon" type="image/png" href="image/smik.png" />
+
+</head>
+
+<body class="dark-futuristic">
+    <div class="particles" id="particles-container"></div>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <div class="loader-container" id="loader">
+        <div class="cyber-loader"></div>
+    </div>
+
+    <header class="header sticky-glass">
+        <a href="#home" class="logo">Momo. <span class="logo-icon"><i class="fas fa-bolt"></i></span></a>
+
+        <!-- Navigation Links Container -->
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#lifestyle">Beyond the Code</a>
+            <a href="#contact">Contact</a>
+
+            <a href="CV/Mikko CV Resume.pdf" download="Mikko_Momo_CV.pdf" class="nav-cta mobile-cv-btn">
+                <i class="fas fa-download"></i> Download CV
+            </a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="CV/Mikko CV Resume.pdf" download="Mikko_Momo_CV.pdf" class="nav-cta"><i
+                    class="fas fa-download"></i> Download CV</a>
+
+            <!-- Toggle Switch -->
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round">
+                        <i class="fas fa-moon icon-moon"></i>
+                        <i class="fas fa-sun icon-sun"></i>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="menu-icon" id="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="home reveal" id="home">
+            <div class="homeContent">
+                <!-- Status Badge
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span>Available for new projects</span>
+                </div>-->
+
+                <h3>HI, I'M</h3>
+                <h1 class="hero-name">Mikko Carpe <span class="name-accent">Momo</span></h1>
+                <h3 class="typing-line"><span class="typing-marker">—</span><span class="typing-text"></span></h3>
+
+
+                <p>I turn complex problems into scalable digital solutions, building reliable web applications and
+                    full-stack systems that solve real-world challenges.
+                </p>
+
+                <!-- Tech Stack Pills -->
+                <div class="hero-tech-pills">
+                    <span class="tech-pill">Laravel • PHP</span>
+                    <span class="tech-pill">React • Vite</span>
+                    <span class="tech-pill">MySQL • AI</span>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-glow">
+                        View My Works <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </a>
+                </div>
+
+                <div class="connect-row">
+                    <span class="connect-label">Connect</span>
+                    <span class="connect-divider" aria-hidden="true"></span>
+
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/mikko-c-momo/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/sros.mik.10/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+
+                        <a href="mailto:mikkoymomo@gmail.com?subject=Project%20Inquiry"
+                            class="social-icon social-contact" aria-label="Contact me via Email"
+                            title="Contact me via Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-img animated-glow">
+                <div class="profile-container">
+                    <div class="galaxy-orbit-container">
+                        <div class="profile-img-wrapper">
+                            <img src="image/img.jpg" alt="Mikko Momo" />
+                        </div>
+                        <div class="orbit-ring">
+                            <div class="tech-icon icon-1" title="HTML5"><i class="devicon-html5-plain"></i></div>
+                            <div class="tech-icon icon-2" title="CSS3"><i class="devicon-css3-plain"></i></div>
+                            <div class="tech-icon icon-3" title="JavaScript"><i class="devicon-javascript-plain"></i>
+                            </div>
+                            <div class="tech-icon icon-4" title="TypeScript"><i class="devicon-typescript-plain"></i>
+                            </div>
+                            <div class="tech-icon icon-5" title="React"><i class="devicon-react-original"></i></div>
+                            <div class="tech-icon icon-6" title="Laravel"><i class="devicon-laravel-plain"></i></div>
+                            <div class="tech-icon icon-7" title="Python"><i class="devicon-python-plain"></i></div>
+                            <div class="tech-icon icon-8" title="Java"><i class="devicon-java-plain"></i></div>
+                            <div class="tech-icon icon-9" title="MySQL"><i class="devicon-mysql-plain"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-down">
+                <span class="mouse-wheel"></span>
+                <p>Scroll Down</p>
+            </div>
+        </section>
+
+        <section class="about reveal" id="about">
+            <div class="about-container">
+                <div class="about-img-wrapper">
+                    <div class="about-glow-bg"></div>
+                    <img src="image/img.jpg" alt="About Mikko Momo">
+                </div>
+                <div class="about-content">
+                    <span class="sub-heading">WHO I AM</span>
+                    <h2 class="heading-left">About <span>Me</span></h2>
+                    <h3>Junior Software Developer</h3>
+                    <p>I am an Information Technology student and Junior Software Developer passionate about building
+                        scalable web applications and intuitive digital solutions. I specialize in full-stack
+                        development, database management, and modern web frameworks. Through academic capstone projects
+                        and hands-on coding, I transform complex system requirements into clean, high-performance
+                        software.
+                    </p>
+
+                    <div class="personal-stats">
+                        <div class="stat-box">
+                            <h4>3+</h4>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>1+</h4>
+                            <p>Certificates</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>2+ Years</h4>
+                            <p>Academic Exp</p>
+                        </div>
+                    </div>
+
+                    <div class="about-buttons">
+                        <a href="#contact" class="btn btn-glow">Work With Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section reveal" id="skills">
+
+            <div class="section-title-wrapper">
+                <span class="eyebrow">TECH STACK</span>
+                <h2 class="section-title">Technical <span>Skills</span></h2>
+                <p class="section-subtitle">
+                    Technologies and tools I use to build web applications, academic systems, and personal projects.
+                </p>
+            </div>
+
+            <!-- ============ SKILL CATEGORIES ============ -->
+            <div class="skills-categories">
+
+                <!-- Frontend Development -->
+                <div class="skill-category">
+                    <h3 class="skill-category-label"><i class="fa-solid fa-laptop-code"></i> Frontend Development</h3>
+                    <div class="skill-badges-row">
+                        <div class="stack-badge" title="HTML5">
+                            <i class="devicon-html5-plain colored"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="stack-badge" title="CSS3">
+                            <i class="devicon-css3-plain colored"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="stack-badge" title="JavaScript">
+                            <i class="devicon-javascript-plain colored"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="stack-badge" title="TypeScript">
+                            <i class="devicon-typescript-plain colored"></i>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="stack-badge" title="React">
+                            <i class="devicon-react-original colored"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="stack-badge" title="Tailwind CSS">
+                            <i class="devicon-tailwindcss-original colored"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="skill-category">
+                    <h3 class="skill-category-label"><i class="fa-solid fa-server"></i> Backend Development</h3>
+                    <div class="skill-badges-row">
+                        <div class="stack-badge" title="PHP">
+                            <i class="devicon-php-plain colored"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="stack-badge" title="Laravel">
+                            <i class="devicon-laravel-original colored"></i>
+                            <span>Laravel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="skill-category-label"><i class="fa-solid fa-code"></i> Programming Languages</h3>
+                    <div class="skill-badges-row">
+                        <div class="stack-badge" title="Java">
+                            <i class="devicon-java-plain colored"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="stack-badge" title="Python">
+                            <i class="devicon-python-plain colored"></i>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category">
+                    <h3 class="skill-category-label"><i class="fa-solid fa-database"></i> Database</h3>
+                    <div class="skill-badges-row">
+                        <div class="stack-badge" title="MySQL">
+                            <i class="devicon-mysql-original colored"></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Deployment -->
+                <div class="skill-category">
+                    <h3 class="skill-category-label"><i class="fa-solid fa-toolbox"></i> Tools &amp; Deployment</h3>
+                    <div class="skill-badges-row">
+                        <div class="stack-badge" title="Git">
+                            <i class="devicon-git-plain colored"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="stack-badge" title="GitHub">
+                            <i class="devicon-github-original"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="stack-badge" title="VS Code">
+                            <i class="devicon-vscode-plain colored"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="stack-badge" title="Vite">
+                            <i class="devicon-vitejs-plain colored"></i>
+                            <span>Vite</span>
+                        </div>
+                        <div class="stack-badge" title="Vercel">
+                            <i class="devicon-vercel-original"></i>
+                            <span>Vercel</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ============ MARQUEE STRIP ============ -->
+            <div class="tech-stack-container">
+                <div class="skills-flex-wrapper" id="tech-marquee-track">
+                    <div class="stack-badge" title="HTML5"><i class="devicon-html5-plain colored"></i><span>HTML5</span>
+                    </div>
+                    <div class="stack-badge" title="CSS3"><i class="devicon-css3-plain colored"></i><span>CSS3</span>
+                    </div>
+                    <div class="stack-badge" title="JavaScript"><i
+                            class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+                    <div class="stack-badge" title="TypeScript"><i
+                            class="devicon-typescript-plain colored"></i><span>TypeScript</span></div>
+                    <div class="stack-badge" title="React"><i
+                            class="devicon-react-original colored"></i><span>React</span></div>
+                    <div class="stack-badge" title="Tailwind CSS"><i
+                            class="devicon-tailwindcss-original colored"></i><span>Tailwind CSS</span></div>
+                    <div class="stack-badge" title="PHP"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+                    <div class="stack-badge" title="Laravel"><i
+                            class="devicon-laravel-original colored"></i><span>Laravel</span></div>
+                    <div class="stack-badge" title="Java"><i class="devicon-java-plain colored"></i><span>Java</span>
+                    </div>
+                    <div class="stack-badge" title="Python"><i
+                            class="devicon-python-plain colored"></i><span>Python</span></div>
+                    <div class="stack-badge" title="MySQL"><i
+                            class="devicon-mysql-original colored"></i><span>MySQL</span></div>
+                    <div class="stack-badge" title="Git"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+                    <div class="stack-badge" title="GitHub"><i class="devicon-github-original"></i><span>GitHub</span>
+                    </div>
+                    <div class="stack-badge" title="VS Code"><i class="devicon-vscode-plain colored"></i><span>VS
+                            Code</span></div>
+                    <div class="stack-badge" title="Vite"><i class="devicon-vitejs-plain colored"></i><span>Vite</span>
+                    </div>
+                    <div class="stack-badge" title="Vercel"><i class="devicon-vercel-original"></i><span>Vercel</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="portfolio reveal" id="portfolio">
+            <div class="text-center">
+                <span class="sub-heading">SELECTED WORK</span>
+                <h2 class="heading">My <span>Projects</span></h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="image/flowers.png" alt="Joycee Blooms Handmade Marketing Project">
+                    </div>
+                    <div class="project-info">
+                        <h4>JOYCEE BLOOMS Handmade</h4>
+                        <p>An interactive, high-performance marketing website built to showcase exquisite handmade
+                            floral arrangements and digital gifts.</p>
+                        <div class="project-tech">
+                            <span>TYPESCRIPT</span><span>REACT</span><span>VITE</span><span>TAILWIND
+                                CSS</span><span>Github</span><span>Vercel</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/mik-devs/bouquet_marketing" target="_blank" class="btn-sm">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://bouquet-marketing.vercel.app/" target="_blank" class="btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open View Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="image/barangay-e.png" alt="Barangay e-Services">
+                    </div>
+                    <div class="project-info">
+                        <h4>Barangay e-Services</h4>
+                        <p>A comprehensive Barangay Management System designed to streamline resident profiling, digital
+                            document requests, and efficient local governance tracking.</p>
+                        <div class="project-tech">
+                            <span>LARAVEL PHP</span><span>MYSQL</span><span>TAILWIND
+                                CSS</span><span>VITE</span><span>Github</span><span>Vercel</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/mik-devs/barangay_e-services" target="_blank" class="btn-sm">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://mik-devs.github.io/barangay_e-services_under_maintenance/" target="_blank"
+                                class="btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open View Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="image/hotel.png" alt="Grand Horizon Hotel Management System">
+                    </div>
+                    <div class="project-info">
+                        <h4>COIL – Grand Horizon Hotel Management System </h4>
+                        <p>A comprehensive hotel management platform designed to streamline room reservations, guest
+                            profiling, and efficient administrative tracking.</p>
+                        <div class="project-tech">
+                            <span>LARAVEL</span><span>PHP</span><span>MYSQL</span><span>TAILWIND
+                                CSS</span><span>VITE</span><span>GITHUB</span><span>VERCEL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/MrrPsy/laravel_project_8" target="_blank" class="btn-sm">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://github.com/MrrPsy/laravel_project_8" class="btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open View Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="certificates reveal" id="certificates">
+            <div class="text-center">
+                <span class="sub-heading">CREDENTIALS</span>
+                <h2 class="heading">My <span>Certificates</span></h2>
+            </div>
+            <div class="certificates-grid">
+                <article class="cert-card">
+                    <div class="cert-img-holder">
+                        <img src="image/cert.jpg" alt="Certificate of Appreciation">
+                    </div>
+                    <div class="cert-info">
+                        <h3>Certificate of Appreciation</h3>
+                        <p>COIL Program: Global Web Design with the theme Bridging Cultures through Digital Interfaces.
+                        </p>
+                    </div>
+                </article>
+
+                <div id="view-cert1" class="cert-modal">
+                    <a href="#_" class="cert-modal-close-overlay"></a>
+                    <div class="cert-modal-content">
+                        <a href="#_" class="cert-modal-close-btn">&times;</a>
+                        <img src="image/cert.jpg" alt="Full Certificate View">
+                    </div>
+                </div>
+        </section>
+
+        <section class="about-lifestyle reveal" id="lifestyle">
+
+            <div class="text-center">
+                <span class="sub-heading">BEYOND DEVELOPMENT</span>
+                <h2 class="heading">Beyond <span>The Code</span></h2>
+            </div>
+
+            <div class="lifestyle-card-wrapper">
+                <div class="personality-showcase-container">
+
+                    <div class="personality-showcase">
+                        <div class="slideshow-container">
+
+                            <div class="slide active">
+                                <img src="image/img5.jpg" alt="Fitness Enthusiast" />
+                                <div class="slide-title">Fitness Enthusiast</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/img4.jpg" alt="Web Developer" />
+                                <div class="slide-title">Web Developer</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/img1.jpg" alt="Classmates" />
+                                <div class="slide-title">BSIT-2B</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/img2.jpg" alt="Inspiration" />
+                                <div class="slide-title">Inspiration</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/joycee.jpg" alt="Support System" />
+                                <div class="slide-title">Support System</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/img3.jpg" alt="Homies" />
+                                <div class="slide-title">Homies</div>
+                            </div>
+                            <div class="slide">
+                                <img src="image/pam.jpg" alt="Friends" />
+                                <div class="slide-title">College Friends</div>
+                            </div>
+
+                            <div class="floating-particles">
+                                <div class="particle"></div>
+                                <div class="particle"></div>
+                                <div class="particle"></div>
+                                <div class="particle"></div>
+                                <div class="particle"></div>
+                                <div class="particle"></div>
+                            </div>
+                        </div>
+
+                        <div class="slideshow-indicators">
+                            <div class="indicator active" data-slide="0"></div>
+                            <div class="indicator" data-slide="1"></div>
+                            <div class="indicator" data-slide="2"></div>
+                            <div class="indicator" data-slide="3"></div>
+                            <div class="indicator" data-slide="4"></div>
+                            <div class="indicator" data-slide="5"></div>
+                            <div class="indicator" data-slide="6"></div>
+                        </div>
+
+                        <div class="current-trait">
+                            <div class="trait-label">Fitness Enthusiast</div>
+                            <div class="trait-description">In the gym, I focus on strength and discipline. On the web, I
+                                focus on precision and detail – whether in fitness or development, I strive for
+                                excellence.</div>
+                        </div>
+                    </div>
+
+                    <div class="quote-text-section">
+                        <div class="profile-box">
+                            <div class="profile-image">
+                                <img src="image/img5.jpg" alt="Mikko Momo" />
+                            </div>
+                        </div>
+
+                        <p class="quote-text">
+                            Success is not just built in code or muscles, but in consistency, patience, and continuous
+                            improvement.
+                        </p>
+
+                        <div class="quote-author">
+                            <span class="author-name">Mikko C. Momo</span>
+                            <span class="bio-highlight">Aspiring Web Developer & Game Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education section removed from layout (details kept in CV / About).
+        <section class="education reveal" id="education">
+            <div class="text-center">
+                <span class="sub-heading">Academic Journey</span>
+                <h2 class="heading">My <span>Education</span></h2>
+            </div>
+
+
+            <div class="education-card">
+                <div class="edu-image-container">
+                    <span class="badge-student">
+                        <i class="fa-solid fa-graduation-cap"></i> IT Student
+                    </span>
+                    <img src="image/eduu.jpg" alt="Mikko Momo Profile" class="edu-profile-img">
+                </div>
+
+                <div class="edu-details-container">
+                    <span class="timeline-date">2024 - Present</span>
+
+                    <h3>Bachelor of Science in Information Technology</h3>
+                    <h4>Davao del Sur State College</h4>
+
+                    <p>
+                        Currently a second-year BS Information Technology student at Davao del Sur State College,
+                        passionate about creating responsive websites and developing software solutions.
+                        I continuously improve my skills through academic projects, self-learning,
+                        and hands-on experience with modern web technologies.
+                    </p>
+                    <ul class="tech-pills">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Laravel</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>MYSQL</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        -->
+        <section class="contact reveal" id="contact">
+            <div class="text-center">
+                <span class="sub-heading">Ready to build something impactful together? Let's connect</span>
+                <h2 class="heading">CONTACT <span>ME</span></h2>
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span id="status-text">Available for new projects</span>
+                </div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-side">
+                    <h3 class="side-title">Let's Talk</h3>
+                    <div class="info-card-glass">
+                        <i class="fas fa-envelope"></i>
+                        <div class="info-text">
+                            <span class="info-label">Email</span>
+                            <p>mikkoymomo@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card-glass">
+                        <i class="fab fa-facebook-messenger"></i>
+                        <div class="info-text">
+                            <span class="info-label">Messenger</span>
+                            <p>Mikko C. Momo</p>
+                        </div>
+                    </div>
+                    <div class="info-card-glass">
+                        <i class="fas fa-phone"></i>
+                        <div class="info-text">
+                            <span class="info-label">Phone</span>
+                            <p>+63 946 107 0701</p>
+                        </div>
+                    </div>
+                    <div class="info-card-glass">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="info-text">
+                            <span class="info-label">Location</span>
+                            <p>Pasig, Kiblawan Davao del Sur, Philippines</p>
+                        </div>
+                    </div>
+                    <div class="info-card-glass">
+                        <i class="far fa-clock"></i>
+                        <div class="info-text">
+                            <span class="info-label">Response Time</span>
+                            <p>Usually within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form-panel glass-form" action="https://formspree.io/f/xyeywjln" method="POST">
+                    <h3 class="form-title">Message Me</h3>
+                    <div class="form-field-group">
+                        <label>Your Name</label>
+                        <input type="text" id="contact-name" name="name" required>
+                    </div>
+                    <div class="form-field-group">
+                        <label>Your Email</label>
+                        <input type="email" id="contact-email" name="email" required>
+                    </div>
+                    <div class="form-field-group">
+                        <label>Subject</label>
+                        <input type="text" id="contact-subject" name="subject" required>
+                    </div>
+                    <div class="form-field-group">
+                        <label>Message</label>
+                        <textarea id="contact-message" name="message" rows="5"
+                            placeholder="Share your project details or get in touch" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btnn-glow submit-btn">
+                        <i class="fas fa-paper-plane"></i> Transmit Data
+                    </button>
+                </form>
+            </div>
+            <div class="contact-links">
+                <a href="https://www.facebook.com/sros.mik.10/" target="_blank" class="contact-link">
+                    <i class="fab fa-facebook contact-link-icon"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.instagram.com/_sros.mik/" target="_blank" class="contact-link">
+                    <i class="fab fa-instagram contact-link-icon"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@boss_mikko?_r=1&amp;_t=ZS-92lrcCuP3Ny" target="_blank"
+                    class="contact-link">
+                    <i class="fab fa-tiktok contact-link-icon"></i>
+                    <span>TikTok</span>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mikkoymomo@gmail.com&su=Job%20Inquiry%20-%20IT%20Portfolio"
+                    target="_blank" class="contact-link">
+                    <i class="fas fa-envelope contact-link-icon"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://web.telegram.org/a/" target="_blank" class="contact-link">
+                    <i class="fab fa-telegram contact-link-icon"></i>
+                    <span>Telegram</span>
+                </a>
+            </div>
+            </div>
+        </section>
+        <div class="chat-bot-container">
+
+            <button class="chat-toggle-btn" id="chat-toggle" aria-label="Open Mikko AI Assistant">
+                <span class="chat-toggle-icon" aria-hidden="true">
+                    <i class="fas fa-robot"></i>
+                </span>
+                <span class="chat-toggle-text">Mikko AI Assistant</span>
+            </button>
+
+            <div class="chat-window" id="chat-window" role="dialog" aria-label="Mikko AI Assistant" aria-modal="true">
+
+                <div class="chat-header">
+                    <div class="chat-profile-info">
+                        <div class="chat-avatar-wrap">
+                            <img src="image/img.jpg" alt="Mikko AI Avatar" class="chat-avatar">
+                            <span class="chat-online-dot" aria-hidden="true"></span>
+                        </div>
+                        <div class="chat-header-text">
+                            <h3>Mikko AI Assistant</h3>
+                            <p class="chat-subtitle"><span class="chat-online-label">●</span> Online · Ready to help</p>
+                        </div>
+                    </div>
+                    <button id="close-chat" class="chat-close-btn" aria-label="Close chat">
+                        <i class="fas fa-times" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <!-- Message area -->
+                <div class="chat-messages" id="chat-messages">
+
+                    <!-- Welcome message -->
+                    <div class="ai-message ai-message-bot">
+                        <div class="ai-message-bubble">
+                            <p><strong>Hi! I'm Mikko's AI Assistant.</strong><br><br>
+                                I can help you explore:<br>
+                                • Projects &amp; Portfolio<br>
+                                • Skills &amp; Technologies<br>
+                                • Education &amp; Experience<br>
+                                • Certificates<br>
+                                • Contact &amp; CV</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick suggestion chips -->
+                    <div class="chat-chips" aria-label="Quick suggestions">
+                        <button class="chat-suggestion" data-query="Tell me about his projects"
+                            type="button">Projects</button>
+                        <button class="chat-suggestion" data-query="What are his skills?" type="button">Skills</button>
+                        <button class="chat-suggestion" data-query="Tell me about Mikko" type="button">About</button>
+                        <button class="chat-suggestion" data-query="Show his certificates"
+                            type="button">Certificates</button>
+                        <button class="chat-suggestion" data-query="Tell me about his education"
+                            type="button">Education</button>
+                        <button class="chat-suggestion" data-query="How can I contact him?"
+                            type="button">Contact</button>
+                        <button class="chat-suggestion" data-query="Download CV" type="button">Download CV</button>
+                    </div>
+
+                    <!-- Typing indicator (hidden by default) -->
+                    <div class="ai-message ai-message-bot chat-typing-wrap" id="chat-typing" style="display:none;"
+                        aria-live="polite" aria-label="Mikko AI is typing">
+                        <div class="ai-message-bubble chat-typing-bubble">
+                            <span class="chat-typing-dot"></span>
+                            <span class="chat-typing-dot"></span>
+                            <span class="chat-typing-dot"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Input area -->
+                <form id="chat-form" class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask me anything…" autocomplete="off"
+                        aria-label="Chat message input" />
+                    <button type="submit" id="send-chat" class="chat-send-btn" aria-label="Send message" disabled>
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#" class="logo">Momo. <span class="logo-icon"><i class="fas fa-bolt"></i></span></a>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="footer-socials">
+                <a href="https://www.facebook.com/sros.mik.10/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/_sros.mik/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@boss_mikko?_r=1&amp;_t=ZS-92lrcCuP3Ny"><i
+                        class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Mikko Momo. All rights reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home" id="to-top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+    <script src="slide/jss.js"></script>
+    <script src="slide/slide.js"></script>
+    <script src="slide/status.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="slide/particle.js"></script>
+
+</body>
+
+</html>
